@@ -17,6 +17,7 @@
 
 ## Primary Lecture Material
 
+- [10-Minute Instructor Lecture](Week_12_10_Minute_Instructor_Lecture.md)
 - [Detailed MATLAB Live Editor Class File](Week_12_Live_Editor_Classwork.m)
 - [MATLAB Live Editor–Style Lecture](MATLAB_Companion.md)
 - [Week 12 Student Classwork Guide](Classwork_Week_12.md)
