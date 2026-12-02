@@ -239,19 +239,46 @@ fprintf('Final test observations = %d\n',length(ytest));
 %% 8. Candidate Model 1 - Linear Regression
 % A linear model provides a useful interpretable baseline.
 %
-% We fit it using development data, then use 5-fold cross-validation to
-% estimate development performance.
+% IMPORTANT MATLAB NOTE:
+% fitlm returns a LinearModel object. Instead of calling crossval directly
+% on that object, we perform 5-fold cross-validation explicitly.
+%
+% This also makes the workflow easier to understand:
+%   1. create five folds;
+%   2. fit on four folds;
+%   3. predict the held-out fold;
+%   4. repeat until every development observation has an out-of-fold
+%      prediction.
 
-linearModel = fitlm(Xdev,ydev);
+rng(42)
+cvLinear = cvpartition(length(ydev),'KFold',5);
 
-cvLinear = crossval(linearModel,'KFold',5);
-predLinearCV = kfoldPredict(cvLinear);
+predLinearCV = zeros(size(ydev));
+
+for fold = 1:cvLinear.NumTestSets
+
+    foldTrainIdx = training(cvLinear,fold);
+    foldValIdx = test(cvLinear,fold);
+
+    XfoldTrain = Xdev(foldTrainIdx,:);
+    yfoldTrain = ydev(foldTrainIdx);
+
+    XfoldVal = Xdev(foldValIdx,:);
+
+    foldModel = fitlm(XfoldTrain,yfoldTrain);
+
+    predLinearCV(foldValIdx) = predict(foldModel,XfoldVal);
+end
 
 rmseLinearCV = sqrt(mean((ydev-predLinearCV).^2));
 maeLinearCV = mean(abs(ydev-predLinearCV));
 
 fprintf('Linear model 5-fold CV MAE  = %.2f MPa\n',maeLinearCV);
 fprintf('Linear model 5-fold CV RMSE = %.2f MPa\n',rmseLinearCV);
+
+% After cross-validation, fit one linear model on all development data.
+% This object is useful later if you want to inspect coefficients.
+linearModel = fitlm(Xdev,ydev);
 
 %% 9. Candidate Model 2 - Regression Tree
 % A regression tree can represent nonlinear relationships and interactions.
