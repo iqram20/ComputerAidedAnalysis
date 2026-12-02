@@ -281,6 +281,52 @@ Before class ends, confirm that you completed:
 
 ---
 
+## Laboratory Submission
+
+The completed Week 12 classwork is a required laboratory submission.
+
+### Submit Through Brightspace
+
+Submit **one MATLAB file** containing all required code, results, figures, and written responses.
+
+Accepted formats:
+
+- `.m`
+- `.mlx`
+
+### Required File Name
+
+```text
+LastName_FirstName_ESC113_Week12_Lab.m
+```
+
+or:
+
+```text
+LastName_FirstName_ESC113_Week12_Lab.mlx
+```
+
+### Submission Checklist
+
+Your submitted file must include:
+
+- [ ] your name at the top of the file;
+- [ ] candidate-model comparison;
+- [ ] 5-fold cross-validation;
+- [ ] tree hyperparameter tuning;
+- [ ] training vs cross-validated RMSE plot;
+- [ ] 5-fold vs 10-fold cross-validation comparison;
+- [ ] final test MAE, RMSE, and R²;
+- [ ] actual-vs-predicted plot;
+- [ ] residual plot;
+- [ ] largest-error analysis;
+- [ ] feature-importance interpretation;
+- [ ] corrected data-leakage code;
+- [ ] engineering summary;
+- [ ] exit-ticket answers.
+
+The file must run without errors. All plots must include descriptive titles, axis labels, and engineering units where applicable.
+
 ## Required Toolbox
 
 Statistics and Machine Learning Toolbox.
