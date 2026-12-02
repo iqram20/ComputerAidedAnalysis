@@ -342,3 +342,71 @@ Why should the final test set remain untouched during tuning?
 # Instructor Closing Line
 
 > In engineering machine learning, a trustworthy workflow is just as important as the model itself.
+
+---
+
+# Required Laboratory Work and Submission
+
+After the lecture, students must complete the Week 12 laboratory activities using the course GitHub materials.
+
+## Required Files
+
+Use:
+
+- [Week 12 MATLAB Live Editor Class File](Week_12_Live_Editor_Classwork.m)
+- [Week 12 Student Classwork Guide](Classwork_Week_12.md)
+
+## Required Laboratory Tasks
+
+Students must complete the following:
+
+1. compare linear regression, regression tree, and bagged ensemble models using cross-validation;
+2. report cross-validated MAE and RMSE;
+3. tune `MaxNumSplits` using development data only;
+4. create the training-RMSE versus cross-validated-RMSE plot;
+5. compare 5-fold and 10-fold cross-validation;
+6. evaluate the selected model on the final test set;
+7. report final-test MAE, RMSE, and R²;
+8. create an actual-versus-predicted plot;
+9. create a residual plot and identify the largest prediction error;
+10. report and interpret the top three predictor-importance values;
+11. correct the data-leakage example;
+12. write the required engineering interpretation and exit-ticket responses.
+
+## Submission Requirements
+
+Submit the completed laboratory work through **Brightspace**.
+
+Students must submit:
+
+- one completed MATLAB file: `.m` or `.mlx`;
+- all requested MATLAB code and written responses inside the file;
+- generated figures must be reproducible when the file is run.
+
+### File Naming
+
+Use:
+
+```text
+LastName_FirstName_ESC113_Week12_Lab.m
+```
+
+or, for a Live Script:
+
+```text
+LastName_FirstName_ESC113_Week12_Lab.mlx
+```
+
+## Submission Standard
+
+Before submitting, verify that:
+
+- the file runs without errors;
+- all classwork sections are completed;
+- plots include titles, axis labels, and units;
+- numerical results include appropriate units;
+- the final test set is not used during model tuning;
+- written interpretations are in the student's own words;
+- the student's name is included at the top of the file.
+
+Incomplete files or files that do not run should be corrected before submission.
