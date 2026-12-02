@@ -17,7 +17,24 @@
 
 ## Primary Lecture Material
 
+- [Detailed MATLAB Live Editor Class File](Week_12_Live_Editor_Classwork.m)
 - [MATLAB Live Editor–Style Lecture](MATLAB_Companion.md)
+- [Week 12 Student Classwork Guide](Classwork_Week_12.md)
+
+The **Detailed MATLAB Live Editor Class File** is the primary runnable lesson. It is organized into small `%%` sections with explanation, code, outputs, interpretation prompts, guided classwork, and an exit ticket. Students should run one section at a time in MATLAB Live Editor.
+
+## In-Class Workflow
+
+1. Reserve the final test set.
+2. Fit and cross-validate candidate models.
+3. Compare linear, tree, and ensemble models.
+4. Tune tree complexity using development data only.
+5. Compare training and cross-validated error.
+6. Evaluate the selected model once on the final test set.
+7. Inspect residuals and large errors.
+8. Interpret feature importance.
+9. Diagnose a data-leakage example.
+10. Complete the engineering summary and exit ticket.
 
 ## Project Workflow
 
